@@ -1,7 +1,7 @@
 {
   "app": "everflow-automations-prod",
-  "image": "registry.fly.io/everflow-automations-prod:release-a0a373c5b87d88266527ca7129991d58e02ea3fd-47047949445",
-  "sha": "a0a373c5b87d88266527ca7129991d58e02ea3fd",
-  "run_url": "https://github.com/dorienq/everflow-automations/actions/runs/47047949445",
-  "requested_at": "2026-12-03T06:14:33Z"
+  "image": "registry.fly.io/everflow-automations-prod:release-6ef744b5c16af6287411a9737b232a40d3f90e99-47050362284",
+  "sha": "6ef744b5c16af6287411a9737b232a40d3f90e99",
+  "run_url": "https://github.com/dorienq/everflow-automations/actions/runs/47050362284",
+  "requested_at": "2026-12-03T06:35:29Z"
 }
